@@ -1,0 +1,602 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Oswald", sans-serif;
+}
+
+.navbar {
+    width: 100%;
+    height: 162px;
+    background: #410C00;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.navbar__top {
+    width: 70%;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    gap: 25px;
+}
+
+.navbar__bottom {
+    width: 70%;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.navbar__top a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+.navbar__bottom a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 17px;
+}
+
+.navbar__bottom a i {
+    color: rgb(218, 141, 32);
+}
+
+.drop {
+    position: relative;
+}
+
+.down {
+    position: absolute;
+    top: 15px;
+    left: 0;
+    width: 200px;
+    height: auto;
+    background-color: transparent;
+    display: none;
+    padding-top: 15px;
+    z-index: 2;
+}
+
+.drop:hover .down {
+    display: block;
+}
+
+.down p {
+    width: 100%;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    padding-left: 15px;
+    color: #410C00;
+    font-weight: bold;
+    background-color: white;
+
+}
+
+.down p:hover {
+    color: navy;
+}
+
+.banner__video {
+    width: 100%;
+    height: 500px;
+    position: relative;
+}
+
+.video {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    z-index: 1;
+}
+
+.video__text {
+    width: 820px;
+    height: auto;
+    font-size: 18px;
+    line-height: 60px;
+    color: white;
+    position: absolute;
+    top: 100px;
+    left: 180px;
+}
+
+.btn {
+    width: 202px;
+    height: 60px;
+    background-color: navy;
+    color: white;
+    border-radius: 30px;
+    margin-top: 20px;
+    border: none;
+    font-size: 15px;
+    transition: 0.5s;
+}
+
+.btn:hover {
+    color: navy;
+    background-color: white;
+}
+
+/* page2 */
+
+.page2 {
+    width: 100%;
+    height: 85vh;
+    background-color: #410C00;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+}
+
+.photo {
+    width: 550px;
+    animation-name: img;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+
+}
+
+@keyframes img {
+    0% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-30px);
+    }
+
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+.page2__text {
+    width: 600px;
+    height: auto;
+    color: white;
+    line-height: 50px;
+    font-size: 22px;
+}
+
+.page2__text h1 {
+    margin: 40px auto;
+}
+
+.page2__btn {
+    width: 202px;
+    height: 60px;
+    background-color: red;
+    color: white;
+    border-radius: 30px;
+    margin-top: 20px;
+    border: none;
+    font-size: 15px;
+    transition: 0.5s;
+}
+
+.page2__btn:hover {
+    color: red;
+    background-color: white;
+}
+
+/* page3 */
+
+.page3 {
+    width: 100%;
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    position: relative;
+}
+
+.page3__text {
+    position: absolute;
+    top: 50px;
+    left: 490px;
+    font-size: 45px;
+    color: rgb(76, 4, 4);
+    ;
+
+}
+
+.bt {
+    width: 99px;
+    height: 11px;
+    background-color: rgb(204, 0, 0);
+    border: none;
+    position: absolute;
+    top: 120px;
+    left: 710px;
+}
+
+.card3 {
+    width: 310px;
+    height: 310px;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.photo3 {
+    width: 100%;
+    height: 310px;
+    transition: 1s;
+}
+
+.photo3:hover {
+    transform: scale(1.1);
+}
+
+.card3 h1 {
+    margin-top: 20px;
+    font-size: 20px;
+    color: rgb(76, 4, 4);
+    letter-spacing: 1px;
+    transition: 0.5s;
+}
+
+.card3 h1:hover {
+    color: navy;
+}
+
+.btn3 {
+    width: 202px;
+    height: 60px;
+    background-color: navy;
+    color: white;
+    border-radius: 30px;
+    margin: 20px auto;
+    border: none;
+    font-size: 15px;
+    transition: 0.5s;
+}
+
+.btn3:hover {
+    color: navy;
+    background-color: white;
+}
+
+/* page4 */
+
+.page4 {
+    width: 100%;
+    height: 70vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url(https://p1.aprimocdn.net/marssnacking/fa55a138-b386-4819-a1a3-b16500c1b723/fa55a138-b386-4819-a1a3-b16500c1b723_DownloadAsJpg.jpg?width=1440&height=650&fit=bounds&quality=90) no-repeat center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 70px;
+}
+
+.text4 {
+    width: 800px;
+    height: 544px;
+    text-align: center;
+    color: rgb(255, 243, 222);
+    line-height: 85px;
+}
+
+.text4 h1 {
+    font-size: 44px;
+}
+
+.bt4 {
+    width: 99px;
+    height: 11px;
+    background-color: rgb(204, 0, 0);
+    border: none;
+}
+
+.btn4 {
+    width: 202px;
+    height: 60px;
+    background-color: navy;
+    color: white;
+    border-radius: 30px;
+    margin: 20px auto;
+    border: none;
+    font-size: 15px;
+    transition: 0.5s;
+}
+
+.btn4:hover {
+    color: navy;
+    background-color: white;
+}
+
+/* page5 */
+.page5 {
+    width: 100%;
+    height: 80vh;
+    background: url(https://www.snickers.com/sites/g/files/fnmzdf616/files/2026-01/snickers_minizise_hero_banner_desktop_4.jpg) no-repeat center/cover;
+}
+
+/* page6 */
+.page6 {
+    width: 100%;
+    height: 80vh;
+    background: url(https://www.snickers.com/cdn-cgi/image/width=1440,height=580,f=auto,quality=90/sites/g/files/fnmzdf616/files/2023-06/SNK_Hi_Protein_Desktop_2880x1160.png) no-repeat center/cover;
+}
+
+/* page7 */
+.page7 {
+    width: 100%;
+    height: 750px;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(https://p1.aprimocdn.net/marssnacking/44eba76d-9fd7-4ccc-8093-b16500c1b74d/44eba76d-9fd7-4ccc-8093-b16500c1b74d_DownloadAsJpg.jpg?width=1440&height=750&fit=bounds&quality=90) no-repeat center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.text7 {
+    width: 1000px;
+    height: auto;
+    color: whitesmoke;
+    text-align: center;
+    font-size: 22px;
+    line-height: 90px;
+}
+
+.card7 {
+    width: 320px;
+    height: 520px;
+    background-color: #410C00;
+    border-radius: 25px;
+    color: whitesmoke;
+    margin-bottom: 70px;
+    font-size: 12px;
+    transition: 0.5s;
+}
+
+.card7:hover {
+    background-color: navy;
+}
+
+.card7 img {
+    width: 80%;
+    margin-left: 35px;
+}
+
+.card7 h4 {
+    margin: 30px 115px;
+    font-size: 14px;
+}
+
+.card7 h1 {
+    font-size: 20px;
+    font-family: "Oswald", sans-serif;
+    letter-spacing: 0.5px;
+    margin: auto 30px;
+}
+
+.btn7-card {
+    width: 80%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    margin: 30px 30px;
+}
+
+.btn7__card {
+    width: 120px;
+    height: 40px;
+    background-color: navy;
+    color: white;
+    border-radius: 30px;
+    border: none;
+    font-size: 12px;
+    transition: 0.5s;
+}
+
+.card7:hover .btn7__card {
+    color: navy;
+    background-color: white;
+}
+
+
+
+
+.btn7 {
+    width: 202px;
+    height: 60px;
+    background-color: white;
+    color: navy;
+    border-radius: 30px;
+    margin: 20px auto;
+    border: none;
+    font-size: 15px;
+    transition: 0.5s;
+}
+
+.btn7:hover {
+    color: white;
+    background-color: navy;
+}
+
+/* footer */
+.footer {
+    width: 100%;
+    height: auto;
+}
+
+.footer__section {
+    width: 100%;
+    height: 166px;
+    background: #21008C;
+    display: flex;
+    align-items: center;
+    padding: 0px 150px;
+    gap: 40px;
+
+}
+
+.footer__section a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+    text-transform: uppercase;
+}
+
+.footer__content {
+    width: 100%;
+    height: 485px;
+    background-color: #3c1400;
+    padding-top: 10px;
+}
+
+.content__top {
+    width: 80%;
+    height: 160px;
+    margin: 0px auto;
+    display: flex;
+
+}
+
+.f__card1 {
+    width: 31%;
+    height: 160px;
+    color: #FFF;
+}
+
+.f__card {
+    width: 23%;
+    height: 160px;
+    color: #FFF;
+    display: flex;
+    flex-direction: column;
+    line-height: 40px;
+}
+
+.f__card a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 17px;
+}
+
+.f__card1 i {
+    font-size: 25px;
+    margin-top: 20px;
+}
+
+.f__icon {
+    display: flex;
+    gap: 30px;
+}
+
+.content__center {
+    width: 80%;
+    height: 110px;
+    margin: 10px auto;
+    display: flex;
+}
+
+.center__right {
+    width: 31%;
+    height: 110px;
+    color: #fff;
+
+}
+
+.right__btn {
+    width: 300px;
+    height: 70px;
+    background-color: whitesmoke;
+    border-radius: 40px;
+    border: none;
+    font-size: 18px;
+    color: #410C00;
+    position: relative;
+    padding-right: 170px;
+}
+.btn__drop{
+    width: 300px;
+    height: 150px;
+    background-color: whitesmoke;
+    color: #410C00;
+    border-radius: 20px;
+    position: absolute;
+    top: -150px;
+    left: auto;
+    display: none;
+
+}
+.btn__drop a{
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    font-size: 18px;
+    margin-left: 10px;
+    line-height: 35px;
+    color: #410C00;
+    font-weight: 300;
+}
+.right__btn:hover .btn__drop{
+    display: block;
+}
+
+
+
+
+.right__btn i{
+   position: absolute;
+   top: 30px;
+   left: 250px;
+}
+
+.center__left {
+    width: 69%;
+    height: 110px;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 400;
+    letter-spacing: 1px;
+}
+hr{
+    width: 80%;
+    height: 1px;
+    color: #fff;
+    margin: 0px auto;
+}
+.content__bottom{
+    width: 80%;
+    height: 112px;
+    margin:20px auto;
+    color: #fff;
+}
+
+.content__bottom h2{
+    font-weight: 400;
+}
+
+.bottom__btn {
+    width: 202px;
+    height: 60px;
+    background-color: transparent;
+    color: white;
+    border-radius: 30px;
+    margin: 20px auto;
+    border: 1px solid white;
+    font-size: 15px;
+    transition: 0.5s;
+}
+
+.bottom__btn:hover {
+    color: navy;
+    background-color: white;
+    border: none;
+}
